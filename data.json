@@ -740,12 +740,12 @@
   {
    "id": "auto-dshs43-beta-11",
    "name": "dshs43-beta",
-   "desc": "새로 시작한 프로젝트.",
+   "desc": "유준우 화이팅",
    "stack": [],
    "team": false,
    "auto": true,
-   "url": null,
-   "isPublic": false,
+   "url": "https://github.com/milkcat322/dshs43-beta",
+   "isPublic": true,
    "first": "2026-11-30",
    "last": "2026-11-30",
    "commits": 1,
@@ -768,7 +768,13 @@
     }
    ],
    "milestones": [],
-   "recent": []
+   "recent": [
+    {
+     "date": "2026-11-30",
+     "title": "사이트 이름을 dshs+ 로: 제목 · 머리글 · 폰 로고 · 홈 화면 이름 · 알림 제목 · 설치 안내 (CACHE dshs43-v39)",
+     "url": "https://github.com/milkcat322/dshs43-beta/commit/763e0da3f60ee93c8bbd51d071a9d479e6221f48"
+    }
+   ]
   }
  ]
 }
