@@ -604,8 +604,8 @@
    "stack": [],
    "team": false,
    "auto": true,
-   "url": null,
-   "isPublic": false,
+   "url": "https://github.com/sxcrxta/color-camera",
+   "isPublic": true,
    "first": "2026-11-04",
    "last": "2026-11-11",
    "commits": 3,
@@ -621,7 +621,23 @@
     }
    ],
    "milestones": [],
-   "recent": []
+   "recent": [
+    {
+     "date": "2026-11-11",
+     "title": "비커 여러 개 동시 측정: 원 여러 개(끌어서 배치), 비커별 종료 판정·그래프, 통합 CSV",
+     "url": "https://github.com/sxcrxta/color-camera/commit/3b610b187f472b09037101b1cd1888d9609eddc2"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "실제 영상 반영: 흰 종이 밝기 보정, 용액 자동 추적, 상대 변화율 기반 종료 판정, 영상 파일 분석",
+     "url": "https://github.com/sxcrxta/color-camera/commit/87cb68a5a7ce86da8dc7c233e6cce349884a0df0"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "색 변화 측정 웹앱: 카메라 영상 옆 ΔE 그래프, 변화 종료 시점 자동 판정",
+     "url": "https://github.com/sxcrxta/color-camera/commit/10e9d799db48aa3604939d7a826524e039af0855"
+    }
+   ]
   },
   {
    "id": "auto-deep-sub-5",
